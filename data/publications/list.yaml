@@ -1,0 +1,86 @@
+works:
+- title: "Education and Selection Into Ethnic Identification: Evidence from Roma People in Romania"
+  pdf: "/pdf/roma-ethnic-identification.pdf"
+  authors: "Andreea Mitrut ⓡ Gabriel Kreindler ⓡ Margareta Matache ⓡ Andrei Munteanu ⓡ Cristian Pop-Eleches"
+  status: "July 2026 (conditional accept, *AEJ: Applied*)"
+  links:
+    - text: "NBER Working Paper"
+      url: "https://www.nber.org/papers/w34383"
+  abstract: >
+    How does ethnic identification vary with education among disadvantaged minorities? We study this question for Roma people, Europe’s largest ethnic minority, using linked Romanian census data and birth records. We measure how individuals change reported ethnicity over time. Roma identification strongly declines with education, from 80% for those with no education to 40% for post-secondary graduates. We estimate a model with persistent individual heterogeneity and find 3-6 times more Roma post-secondary graduates than in official data. Survey data we collect shows that most Romanians are unaware of these patterns. Such selective changes in ethnic identification may reinforce stereotypes about marginalized groups.
+
+- title: "Optimal Public Transportation Networks: Evidence from the World's Largest Bus Rapid Transit System in Jakarta"
+  pdf: "https://www.aeaweb.org/articles?id=10.1257/aer.20230768"
+  coauthors: "Arya Gaduh, Tilman Graff, Rema Hanna, and Ben Olken"
+  status: "September 2026 (*American Economic Review*)"
+  links:
+    - text: "ungated"
+      url: "https://drive.google.com/file/d/1qeN3o4ceepdViNdbQr8guMZOmJyBjnB9/view?usp=sharing"
+    - text: "NBER Working Paper"
+      url: "https://www.nber.org/papers/w31369"
+    - text: "NBER Digest"
+      url: "https://www.nber.org/digest/20239/designing-public-transit-network-evidence-jakarta"
+    - text: "Data and Code"
+      url: "http://www.openicpsr.org/openicpsr/project/229161/version/V1/view"
+  abstract: >
+    Designing public transport networks involves tradeoffs between coverage, service frequency, and direct service. We use the expansion of the bus system in Jakarta, Indonesia, to study these tradeoffs. We analyze how new direct connections, changes in bus travel time, and wait time reductions affect bus ridership and aggregate flows, and estimate a transit network demand model by matching the route launch events. Commuters in Jakarta are 2-3 times more sensitive to wait time than bus time, and inattentive to long routes. We develop a flexible framework to characterize optimal networks. A less concentrated network would increase ridership and commuter welfare.
+
+- title: "Peak-Hour Road Congestion Pricing: Experimental Evidence and Equilibrium Implications"
+  pdf: "/pdf/congestion-pricing-econometrica.pdf"
+  journal: "Econometrica, Vol. 92, No. 4 (July, 2024)"
+  doi: "http://dx.doi.org/10.3982/ECTA18422"
+  links:
+    - text: "NBER Working Paper"
+      url: "https://www.nber.org/papers/w30903"
+    - text: "Appendix"
+      url: "https://data.nber.org/data-appendix/w30903/nber-app.pdf"
+    - text: "Data and Code"
+      url: "https://zenodo.org/records/10637043"
+  abstract: >
+    Developing country megacities suffer from severe road traffic congestion, yet the level of congestion is not a direct measure of equilibrium inefficiency. I study the peak-hour traffic congestion equilibrium in Bangalore. To measure travel preferences, I use a model of departure time choice to design a field experiment with congestion pricing policies and implement it using precise GPS data. Commuter responses in the experiment reveal moderate schedule inflexibility and a high value of time. I then show that in Bangalore, traffic density has a moderate and linear impact on travel delay. My policy simulations with endogenous congestion indicate that optimal congestion charges would lead to a small reduction in travel times, and small commuter welfare gains. This result is driven primarily by the shape of the congestion externality. Overall, these results suggest limited commuter welfare benefits from peak-spreading traffic policies in cities like Bangalore.
+
+- title: "Measuring Commuting and Economic Activity inside Cities with Cell Phone Records"
+  pdf: "https://direct.mit.edu/rest/article/doi/10.1162/rest_a_01085/106912/Measuring-Commuting-and-Economic-Activity-Inside"
+  coauthors: "[Yuhei Miyauchi](https://sites.google.com/view/yuhei-miyauchi/home)"
+  journal: "The Review of Economics and Statistics (2023) 105 (4)."
+  doi: "https://doi.org/10.1162/rest_a_01085"
+  links:
+    - text: "NBER Working Paper"
+      url: "https://www.nber.org/papers/w28516"
+    - text: "Data and Code"
+      url: "https://github.com/Gkreindler/replication-cell"
+  abstract: >
+    We show how to use commuting flows to infer the spatial distribution of income within a city. A simple workplace choice model predicts a gravity equation for commuting flows whose destination fixed effects correspond to wages. We implement this method with cell phone transaction data from Dhaka and Colombo. Model-predicted income predicts separate income data, at the workplace and residential level, and by skill group. Unlike machine learning approaches, our method does not require training data, yet achieves comparable predictive power. We show that hartals (transportation strikes) in Dhaka reduce commuting more for high model-predicted wage and high-skill commuters.
+
+- title: "Citywide effects of high-occupancy vehicle restrictions: Evidence from “three-in-one” in Jakarta"
+  pdf: "http://science.sciencemag.org/content/357/6346/89"
+  coauthors: "Rema Hanna and Ben Olken"
+  journal: "Science, Vol. 357 (6346), 2017."
+  links:
+    - text: "Data and Code (including travel time data collection code) [Stata, python]"
+      url: "https://doi.org/10.7910/DVN/48U7GP"
+  press: "[Los Angeles Times](http://www.latimes.com/science/sciencenow/la-sci-sn-carpool-lane-policy-20170706-story.html), [CNN](http://money.cnn.com/2017/07/06/technology/culture/jakarta-hov-lanes/index.html), [Spectrum IEEE](https://spectrum.ieee.org/cars-that-think/transportation/efficiency/what-happens-when-carpooling-laws-suddenly-change-chaos), [The Guardian](https://www.theguardian.com/cities/2017/aug/01/lessons-fast-lane-study-car-pooling-works-jakarta-google)"
+  abstract: >
+    Widespread use of single-occupancy cars often leads to traffic congestion. Using anonymized traffic speed data from Android phones collected through Google Maps, we investigated whether high-occupancy vehicle (HOV) policies can combat congestion. We studied Jakarta’s “three-in-one” policy, which required all private cars on two major roads to carry at least three passengers during peak hours. After the policy was abruptly abandoned in April 2016, delays rose from 2.1 to 3.1 minutes per kilometer (min/km) in the morning peak and from 2.8 to 5.3 min/km in the evening peak. The lifting of the policy led to worse traffic throughout the city, even on roads that had never been restricted or at times when restrictions had never been in place. In short, we find that HOV policies can greatly improve traffic conditions.
+
+- title: "Debunking the Stereotype of the Lazy Welfare Recipient: Evidence from Cash Transfer Programs Worldwide"
+  pdf: "https://academic.oup.com/wbro/article/32/2/155/4098285/Debunking-the-Stereotype-of-the-Lazy-Welfare"
+  coauthors: "Abhijit Banerjee, Rema Hanna, and Ben Olken"
+  journal: "World Bank Research Observer, Vol. 32 (2), 2017."
+  press: "[The New York Times](http://www.nytimes.com/2015/10/21/business/the-myth-of-welfares-corrupting-influence-on-the-poor.html), [Vox](https://www.vox.com/policy-and-politics/2015/11/20/9764324/welfare-cash-transfer-work)"
+  abstract: >
+    Targeted transfer programs for poor citizens have become increasingly common in the developing world. Yet, a common concern among policy-makers and citizens is that such programs tend to discourage work. We re-analyze the data from seven randomized controlled trials of government-run cash transfer programs in six developing countries throughout the world, and find no systematic evidence that cash transfer programs discourage work.
+
+- title: "Rapid Innovation Diffusion in Social Networks"
+  pdf: "http://www.pnas.org/content/early/2014/07/10/1400842111.short"
+  coauthors: "Peyton Young"
+  journal: "Proceedings of the National Academy of Sciences, Vol. 111 (3), 2014."
+  abstract: >
+    Social and technological innovations often spread through social networks as people respond to what their neighbors are doing. Previous research has identified specific network structures, such as local clustering, that promote rapid diffusion. Here we derive bounds that are independent of network structure and size, such that diffusion is fast whenever the payoff gain from the innovation is sufficiently high and the agents’ responses are sufficiently noisy. We also provide a simple method for computing an upper bound on the expected time it takes for the innovation to become established in any finite network. For example, if agents choose log-linear responses to what their neighbors are doing, it takes on average less than 80 revision periods for the innovation to diffuse widely in any network, provided that the error rate is at least 5% and the payoff gain (relative to the status quo) is at least 150%. Qualitatively similar results hold for other smoothed best-response functions and populations that experience heterogeneous payoff shocks.
+
+- title: "Fast Convergence in Evolutionary Equilibrium Selection"
+  pdf: "http://www.sciencedirect.com/science/article/pii/S0899825613000262"
+  coauthors: "Peyton Young"
+  journal: "Games and Economic Behavior, Vol. 80, 2013."
+  abstract: >
+    Stochastic best response models provide sharp predictions about equilibrium selection when the noise level is arbitrarily small. The difficulty is that, when the noise is extremely small, it can take an extremely long time for a large population to reach the stochastically stable equilibrium. An important exception arises when players interact locally in small close-knit groups; in this case convergence can be rapid for small noise and an arbitrarily large population. We show that a similar result holds when the population is fully mixed and there is no local interaction. Moreover, the expected waiting times are comparable to those in local interaction models.

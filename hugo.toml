@@ -1,0 +1,62 @@
+baseURL = "https://gkreindler.github.io/"
+title = "Gabriel Kreindler"
+theme = "academimal"
+defaultContentLanguage = "en"
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  # Shown after your name in the browser tab and in search results
+  tagline = "Development and Transportation Economics"
+  # Text under your name in the sidebar
+  shortbio = "Assistant Professor of Economics, Harvard University"
+  # Photo shown in the sidebar (file in static/)
+  logo = "headshot.jpg"
+  # Description that search engines show under the page title
+  description = "Gabriel Kreindler, Assistant Professor of Economics at Harvard University. Development economics, urban mobility, and transportation."
+
+  # Contact links in the sidebar. Delete a line (or leave it empty) to hide it.
+  email = "gkreindler@g.harvard.edu"
+  cv = "/pdf/kreindler-cv.pdf"
+  github = "https://github.com/Gkreindler"
+  scholar = "https://scholar.google.com/citations?user=jd3PTGAAAAAJ"
+
+  # Paper sections, in the order they appear on the page.
+  #   title = heading shown on the page and in the sidebar
+  #   data  = folder under data/ that holds the entries
+  #   id    = anchor used in the page address (e.g. #workingpapers)
+  [[params.sections]]
+    id = "workingpapers"
+    title = "Working Papers"
+    data = "working_papers"
+
+  [[params.sections]]
+    id = "workinprogress"
+    title = "Work in Progress"
+    data = "work_in_progress"
+
+  [[params.sections]]
+    id = "publications"
+    title = "Publications"
+    data = "publications"
+
+  [[params.sections]]
+    id = "otherpublications"
+    title = "Non-Refereed Publications"
+    data = "other_publications"
+
+  [[params.sections]]
+    id = "permanentworkingpapers"
+    title = "Permanent Working Papers"
+    data = "permanent_working_papers"
+
+  [[params.sections]]
+    id = "software"
+    title = "Software"
+    data = "software"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+# Keep quotes and apostrophes exactly as typed (no automatic curly quotes)
+[markup.goldmark.extensions.typographer]
+  disable = true

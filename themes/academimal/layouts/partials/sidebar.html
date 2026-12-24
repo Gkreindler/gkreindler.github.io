@@ -1,0 +1,10 @@
+{{- /* On the home page the section links jump within the page; elsewhere (e.g. the 404 page) they point back to it. */ -}}
+{{- $base := "" }}{{ if not .IsHome }}{{ $base = "/" | relURL }}{{ end }}
+<nav>
+<p class="contactinfo"><a href="{{ $base }}#bio">Bio</a></p>
+{{- range $s := .Site.Params.sections }}
+{{- if index hugo.Data $s.data }}
+<p class="contactinfo"><a href="{{ $base }}#{{ $s.id }}">{{ $s.title }}</a></p>
+{{- end }}
+{{- end }}
+</nav>

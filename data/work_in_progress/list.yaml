@@ -1,0 +1,13 @@
+works:
+- title: "An Experimental Test of Whether Policies Scale: Evidence from Delhi's Free Bus Scheme"
+  coauthors: "Girija Borker and Dev Patel"
+  abstract: >
+    Testing whether a policy successfully performs at scale is often difficult because of the absence of a plausible counterfactual. We show that even when the policy itself cannot be randomized, its scale-up fidelity can still be evaluated by randomizing additional access to a pilot run of the same treatment among a sample of people already covered by the at-scale version. Under policy idempotence—receiving a policy twice is equivalent to receiving it once—this experiment tests whether the at-scale implementation delivers the effects of a pilot version. We apply this test to Delhi's landmark reform granting access to free bus travel for all women citywide, a treatment with clear idempotence. We randomized delivery of bus passes among 746 low-income women and collected panel mobility data spanning the pass distribution and the citywide rollout. Before the full-scale launch, passes increased bus trips by 64%. After the city made buses universally free, including for the control group of the pilot experiment, the treatment effect nevertheless persisted with no detectable attenuation. We show this persistence is not due to the citywide policy not being implemented, a lack of awareness, or crowding. Instead, the evidence suggests increased personalization in the pilot made free travel more salient than the government's version. Overall, we reject that the at-scale implementation of the free buses policy in Delhi delivered the same mobility effects as the pilot.
+
+- title: "Workers in Space"
+  coauthors: "Julia Cajal Grossi"
+  status: "Fieldwork completed"
+
+- title: "Reducing “Slack” in Informal Transit: The Impact of Temporary Subsidies on Urban Mobility in Kampala"
+  coauthors: "Jay Garg, Tamara Kerzhner, Judith Mbabazi, Eu-Wayne Mok, and Carole Voulgaris"
+  status: "Fieldwork ongoing"

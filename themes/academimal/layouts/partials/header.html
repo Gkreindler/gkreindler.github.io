@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Lang }}">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>{{ if eq .Kind "404" }}Page not found | {{ end }}{{ .Site.Title }}{{ with .Site.Params.tagline }} | {{ . }}{{ end }}</title>
+        {{ with .Site.Params.description }}<meta name="description" content="{{ . }}">{{ end }}
+        <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+        <link rel="icon" type="image/x-icon" href="{{ "favicon.ico" | relURL }}">
+    </head>
+    <body>
+        <div class="wrapper">
+            <header>
+                <h1>{{ .Site.Title }}</h1>
+
+                {{ with .Site.Params.shortbio }}<p class="shortbio">{{ . }}</p>{{ end }}
+
+                {{ with .Site.Params.logo }}
+                <img class="headshot" src="{{ . | relURL }}" alt="Photo of {{ $.Site.Title }}" />
+                {{ end }}
+
+                <div class="contact">
+                {{ with .Site.Params.email }}<p class="contactinfo"><a href="mailto:{{ . }}">{{ . }}</a></p>{{ end }}
+                {{ $links := slice }}
+                {{ with .Site.Params.cv }}{{ $links = $links | append (dict "text" "CV" "url" .) }}{{ end }}
+                {{ with .Site.Params.scholar }}{{ $links = $links | append (dict "text" "Google Scholar" "url" .) }}{{ end }}
+                {{ with .Site.Params.github }}{{ $links = $links | append (dict "text" "GitHub" "url" .) }}{{ end }}
+                {{ with $links }}<p class="contactinfo">{{ range $i, $l := . }}{{ if $i }}<span class="sep"> · </span>{{ end }}<a href="{{ $l.url }}" target="_blank" rel="noopener">{{ $l.text }}</a>{{ end }}</p>{{ end }}
+                </div>
+
+                <hr/>
+
+                {{ partial "sidebar.html" . }}
+            </header>

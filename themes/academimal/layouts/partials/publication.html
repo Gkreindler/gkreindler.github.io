@@ -1,0 +1,24 @@
+<div class="paper">
+<h3>{{ with .pdf }}<a href="{{ . }}" target="_blank" rel="noopener">{{ end }}{{ .title }}{{ with .pdf }}</a>{{ end }}</h3>
+{{- with .authors }}
+<p class="authors">{{ . | markdownify }}</p>
+{{- end }}
+{{- with .coauthors }}
+<p class="authors">(with {{ . | markdownify }})</p>
+{{- end }}
+{{- with .journal }}
+<p class="journal"><em>{{ . | markdownify }}</em>{{ with $.doi }} <a href="{{ . }}" target="_blank" rel="noopener">{{ . }}</a>{{ end }}</p>
+{{- end }}
+{{- with .status }}
+<p class="status">{{ . | markdownify }}</p>
+{{- end }}
+{{- with .links }}
+<p class="links">{{ range $i, $l := . }}{{ if $i }}<span class="sep"> · </span>{{ end }}<a href="{{ $l.url }}" target="_blank" rel="noopener">{{ $l.text }}</a>{{ end }}</p>
+{{- end }}
+{{- with .press }}
+<p class="press">Press coverage: {{ . | markdownify }}</p>
+{{- end }}
+{{- with .abstract }}
+<details class="abstract"><summary>Abstract</summary><p>{{ . | markdownify }}</p></details>
+{{- end }}
+</div>

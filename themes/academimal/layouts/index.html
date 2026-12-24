@@ -1,0 +1,23 @@
+{{ define "main" -}}
+<div class="block" data-section="bio">
+<h2 id="bio">Bio</h2>
+{{ with .GetPage "/sections/aboutme" }}{{ .Content }}{{ end }}
+</div>
+
+{{- range $s := .Site.Params.sections }}
+{{- with index hugo.Data $s.data }}
+<hr>
+<div class="block" data-section="{{ $s.id }}">
+<h2 id="{{ $s.id }}">{{ $s.title }}</h2>
+{{- range $file := . }}
+{{- range $file.works }}
+{{ partial "publication.html" . }}
+{{- end }}
+{{- end }}
+</div>
+{{- end }}
+{{- end }}
+
+<hr>
+<p class="updated"><small>Last updated {{ now.Format "January 2, 2006" }}</small></p>
+{{- end }}
