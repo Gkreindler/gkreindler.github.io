@@ -1,6 +1,5 @@
 {{ define "main" -}}
-<div class="block" data-section="bio">
-<h2 id="bio">Bio</h2>
+<div class="block" data-section="bio" id="bio">
 {{ with .GetPage "/sections/aboutme" }}{{ .Content }}{{ end }}
 </div>
 
