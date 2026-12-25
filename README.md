@@ -63,7 +63,7 @@ If a change breaks the build, the Actions tab shows a red ✗, and the live site
 
 ## Common updates
 
-- **A paper gets published:** cut its block from `working_papers/list.yaml`, paste it into `publications/list.yaml`, add a `journal:` line (and `doi:`), and update `status` or delete it.
+- **A paper gets published:** cut its block from `working_papers/list.yaml`, paste it into `publications/list.yaml`, add `journal:` and `doi:` lines, and update `status` or delete it. Point `pdf:` at the journal page (the DOI address) and move the paper's own PDF to an "Ungated" item at the top of `links`. Publication links follow the order Ungated, Appendix, NBER Working Paper, NBER Digest, Data and Code. Press coverage goes in `press`.
 - **New replication package:** add a "Data and Code" item under the paper's `links`.
 - **New CV:** upload the new file to `static/pdf/` as `kreindler-cv.pdf` (Add file → Upload files). It replaces the old file, and the link stays the same.
 - **New or revised paper PDF:** upload it to `static/pdf/` and set the paper's `pdf:` field to `/pdf/filename.pdf`. A file with the same name as an existing one replaces it, so a revised draft needs no other edit. Files uploaded through the browser must be under 25 MB each.

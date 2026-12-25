@@ -1,32 +1,35 @@
 works:
 - title: "Education and Selection Into Ethnic Identification: Evidence from Roma People in Romania"
-  pdf: "/pdf/roma-ethnic-identification.pdf"
+  pdf: "https://www.aeaweb.org/articles?id=10.1257/app.20260147"
   authors: "Andreea Mitrut ⓡ Gabriel Kreindler ⓡ Margareta Matache ⓡ Andrei Munteanu ⓡ Cristian Pop-Eleches"
   journal: "American Economic Journal: Applied Economics (forthcoming)"
   links:
-    - text: "Journal Page"
-      url: "https://www.aeaweb.org/articles?id=10.1257/app.20260147"
+    - text: "Ungated"
+      url: "/pdf/roma-ethnic-identification.pdf"
     - text: "NBER Working Paper"
       url: "https://www.nber.org/papers/w34383"
   abstract: >
     How does ethnic identification vary with education among disadvantaged minorities? We study this question for Roma people, Europe’s largest ethnic minority, using linked Romanian census data and birth records. We measure how individuals change reported ethnicity over time. Roma identification strongly declines with education, from 80% for those with no education to 40% for post-secondary graduates. We estimate a model with persistent individual heterogeneity and find 3-6 times more Roma post-secondary graduates than in official data. Survey data we collect shows that most Romanians are unaware of these patterns. Such selective changes in ethnic identification may reinforce stereotypes about marginalized groups.
 
 - title: "A Review of Optimal Urban Transportation Policy"
-  pdf: "/pdf/optimal-urban-transportation-policy-review.pdf"
+  pdf: "https://doi.org/10.1016/j.regsciurbeco.2026.104315"
   coauthors: "Milena Almagro"
-  journal: "Regional Science and Urban Economics, Vol. 124 (March, 2027), 104315"
+  journal: "Regional Science and Urban Economics, Vol. 124 (March, 2027)"
   doi: "https://doi.org/10.1016/j.regsciurbeco.2026.104315"
   status: "Special issue on urban economics and transport"
+  links:
+    - text: "Ungated"
+      url: "/pdf/optimal-urban-transportation-policy-review.pdf"
   abstract: >
     Urban transportation markets feature both externalities and economies of scale, so decentralized outcomes are usually inefficient. We review the economics of optimal infrastructure provision and pricing within metropolitan areas. We organize the topic around a stylized model in which a planner chooses infrastructure and pricing subject to equilibrium, feasibility, and budget constraints. We then survey the evidence on travel demand and the value of travel time, on the road technology linking traffic and infrastructure to travel times, on other externalities, and on infrastructure costs. Among papers that solve for optimal policy, few study infrastructure investment and most focus on optimal pricing. We document mostly small welfare gains, with a median deadweight loss from unpriced congestion of 4 percent of the time cost of travel. In a simple benchmark model, this loss depends more on the elasticity of travel time with respect to traffic than on the demand elasticity. There is more consensus on key travel demand parameters, whereas estimates of the road technology vary by up to an order of magnitude. We conclude that better measurement of the road technology and of infrastructure costs is of first-order importance for quantifying the welfare gains from optimal policy.
 
 - title: "Optimal Public Transportation Networks: Evidence from the World's Largest Bus Rapid Transit System in Jakarta"
-  pdf: "https://www.aeaweb.org/articles?id=10.1257/aer.20230768"
+  pdf: "https://doi.org/10.1257/aer.20230768"
   coauthors: "Arya Gaduh, Tilman Graff, Rema Hanna, and Ben Olken"
   journal: "American Economic Review, Vol. 116, No. 9 (September, 2026)"
   doi: "https://doi.org/10.1257/aer.20230768"
   links:
-    - text: "ungated"
+    - text: "Ungated"
       url: "/pdf/optimal-transit-networks-jakarta.pdf"
     - text: "NBER Working Paper"
       url: "https://www.nber.org/papers/w31369"
@@ -38,14 +41,16 @@ works:
     Designing public transport networks involves tradeoffs between coverage, service frequency, and direct service. We use the expansion of the bus system in Jakarta, Indonesia, to study these tradeoffs. We analyze how new direct connections, changes in bus travel time, and wait time reductions affect bus ridership and aggregate flows, and estimate a transit network demand model by matching the route launch events. Commuters in Jakarta are 2-3 times more sensitive to wait time than bus time, and inattentive to long routes. We develop a flexible framework to characterize optimal networks. A less concentrated network would increase ridership and commuter welfare.
 
 - title: "Peak-Hour Road Congestion Pricing: Experimental Evidence and Equilibrium Implications"
-  pdf: "/pdf/congestion-pricing-econometrica.pdf"
+  pdf: "https://doi.org/10.3982/ECTA18422"
   journal: "Econometrica, Vol. 92, No. 4 (July, 2024)"
   doi: "https://doi.org/10.3982/ECTA18422"
   links:
-    - text: "NBER Working Paper"
-      url: "https://www.nber.org/papers/w30903"
+    - text: "Ungated"
+      url: "/pdf/congestion-pricing-econometrica.pdf"
     - text: "Appendix"
       url: "https://data.nber.org/data-appendix/w30903/nber-app.pdf"
+    - text: "NBER Working Paper"
+      url: "https://www.nber.org/papers/w30903"
     - text: "Data and Code"
       url: "https://zenodo.org/records/10637043"
   abstract: >
@@ -54,7 +59,7 @@ works:
 - title: "Measuring Commuting and Economic Activity inside Cities with Cell Phone Records"
   pdf: "https://doi.org/10.1162/rest_a_01085"
   coauthors: "[Yuhei Miyauchi](https://sites.google.com/view/yuhei-miyauchi/home)"
-  journal: "The Review of Economics and Statistics (2023) 105 (4)."
+  journal: "Review of Economics and Statistics, Vol. 105, No. 4 (July, 2023)"
   doi: "https://doi.org/10.1162/rest_a_01085"
   links:
     - text: "NBER Working Paper"
@@ -64,13 +69,15 @@ works:
   abstract: >
     We show how to use commuting flows to infer the spatial distribution of income within a city. A simple workplace choice model predicts a gravity equation for commuting flows whose destination fixed effects correspond to wages. We implement this method with cell phone transaction data from Dhaka and Colombo. Model-predicted income predicts separate income data, at the workplace and residential level, and by skill group. Unlike machine learning approaches, our method does not require training data, yet achieves comparable predictive power. We show that hartals (transportation strikes) in Dhaka reduce commuting more for high model-predicted wage and high-skill commuters.
 
-- title: "Citywide effects of high-occupancy vehicle restrictions: Evidence from “three-in-one” in Jakarta"
+- title: "Citywide Effects of High-Occupancy Vehicle Restrictions: Evidence from “Three-in-One” in Jakarta"
   pdf: "https://doi.org/10.1126/science.aan2747"
   coauthors: "Rema Hanna and Ben Olken"
-  journal: "Science, Vol. 357 (6346), 2017."
+  journal: "Science, Vol. 357, No. 6346 (July, 2017)"
   doi: "https://doi.org/10.1126/science.aan2747"
   links:
-    - text: "Data and Code (including travel time data collection code) [Stata, python]"
+    - text: "NBER Working Paper"
+      url: "https://www.nber.org/papers/w23295"
+    - text: "Data and Code"
       url: "https://doi.org/10.7910/DVN/48U7GP"
   press: "[Los Angeles Times](http://www.latimes.com/science/sciencenow/la-sci-sn-carpool-lane-policy-20170706-story.html), [CNN](http://money.cnn.com/2017/07/06/technology/culture/jakarta-hov-lanes/index.html), [Spectrum IEEE](https://spectrum.ieee.org/cars-that-think/transportation/efficiency/what-happens-when-carpooling-laws-suddenly-change-chaos), [The Guardian](https://www.theguardian.com/cities/2017/aug/01/lessons-fast-lane-study-car-pooling-works-jakarta-google)"
   abstract: >
@@ -79,7 +86,7 @@ works:
 - title: "Debunking the Stereotype of the Lazy Welfare Recipient: Evidence from Cash Transfer Programs Worldwide"
   pdf: "https://doi.org/10.1093/wbro/lkx002"
   coauthors: "Abhijit Banerjee, Rema Hanna, and Ben Olken"
-  journal: "World Bank Research Observer, Vol. 32 (2), 2017."
+  journal: "World Bank Research Observer, Vol. 32, No. 2 (August, 2017)"
   doi: "https://doi.org/10.1093/wbro/lkx002"
   press: "[The New York Times](http://www.nytimes.com/2015/10/21/business/the-myth-of-welfares-corrupting-influence-on-the-poor.html), [Vox](https://www.vox.com/policy-and-politics/2015/11/20/9764324/welfare-cash-transfer-work)"
   abstract: >
@@ -88,7 +95,7 @@ works:
 - title: "Rapid Innovation Diffusion in Social Networks"
   pdf: "https://doi.org/10.1073/pnas.1400842111"
   coauthors: "Peyton Young"
-  journal: "Proceedings of the National Academy of Sciences, Vol. 111 (3), 2014."
+  journal: "Proceedings of the National Academy of Sciences, Vol. 111, Suppl. 3 (July, 2014)"
   doi: "https://doi.org/10.1073/pnas.1400842111"
   abstract: >
     Social and technological innovations often spread through social networks as people respond to what their neighbors are doing. Previous research has identified specific network structures, such as local clustering, that promote rapid diffusion. Here we derive bounds that are independent of network structure and size, such that diffusion is fast whenever the payoff gain from the innovation is sufficiently high and the agents’ responses are sufficiently noisy. We also provide a simple method for computing an upper bound on the expected time it takes for the innovation to become established in any finite network. For example, if agents choose log-linear responses to what their neighbors are doing, it takes on average less than 80 revision periods for the innovation to diffuse widely in any network, provided that the error rate is at least 5% and the payoff gain (relative to the status quo) is at least 150%. Qualitatively similar results hold for other smoothed best-response functions and populations that experience heterogeneous payoff shocks.
@@ -96,7 +103,7 @@ works:
 - title: "Fast Convergence in Evolutionary Equilibrium Selection"
   pdf: "https://doi.org/10.1016/j.geb.2013.02.004"
   coauthors: "Peyton Young"
-  journal: "Games and Economic Behavior, Vol. 80, 2013."
+  journal: "Games and Economic Behavior, Vol. 80 (July, 2013)"
   doi: "https://doi.org/10.1016/j.geb.2013.02.004"
   abstract: >
     Stochastic best response models provide sharp predictions about equilibrium selection when the noise level is arbitrarily small. The difficulty is that, when the noise is extremely small, it can take an extremely long time for a large population to reach the stochastically stable equilibrium. An important exception arises when players interact locally in small close-knit groups; in this case convergence can be rapid for small noise and an arbitrarily large population. We show that a similar result holds when the population is fully mixed and there is no local interaction. Moreover, the expected waiting times are comparable to those in local interaction models.

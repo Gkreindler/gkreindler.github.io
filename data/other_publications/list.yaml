@@ -1,10 +1,13 @@
 works:
 - title: "Spatial Externalities, Inefficiency, and Sufficient Statistics"
-  pdf: "/pdf/spatial-externalities-aea-pp.pdf"
+  pdf: "https://doi.org/10.1257/pandp.20251080"
   coauthors: "[Kartik Patekar](https://www.kartikpatekar.com/)"
-  journal: "AEA Papers and Proceedings 2025 (invited)"
+  journal: "AEA Papers and Proceedings, Vol. 115 (May, 2025)"
   doi: "https://doi.org/10.1257/pandp.20251080"
+  status: "Invited paper"
   links:
+    - text: "Ungated"
+      url: "/pdf/spatial-externalities-aea-pp.pdf"
     - text: "Data and Code"
       url: "https://www.openicpsr.org/openicpsr/project/229141/version/V1/view"
   abstract: >
