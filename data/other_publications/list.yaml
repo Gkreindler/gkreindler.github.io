@@ -1,8 +1,9 @@
 works:
 - title: "Spatial Externalities, Inefficiency, and Sufficient Statistics"
   pdf: "/pdf/spatial-externalities-aea-pp.pdf"
-  coauthors: "[Kartik Patekar](https://www.povertyactionlab.org/person/patekar)"
+  coauthors: "[Kartik Patekar](https://www.kartikpatekar.com/)"
   journal: "AEA Papers and Proceedings 2025 (invited)"
+  doi: "https://doi.org/10.1257/pandp.20251080"
   links:
     - text: "Data and Code"
       url: "https://www.openicpsr.org/openicpsr/project/229141/version/V1/view"
