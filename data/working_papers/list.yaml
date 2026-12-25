@@ -1,6 +1,6 @@
 works:
 - title: "Infrastructure Inequality: Who Pays the Cost of Road Roughness?"
-  pdf: "https://drive.google.com/file/d/1t9IDNGHJaoBXhz5rO-tn7jxXCgaJnIuR/view?usp=sharing"
+  pdf: "/pdf/road-roughness.pdf"
   coauthors: "Lindsey Currier and Edward L. Glaeser"
   status: "November 2024 (revise and resubmit, *Quarterly Journal of Economics*)"
   links:
@@ -20,10 +20,3 @@ works:
       url: "https://voxdev.org/topic/labour-markets/why-workers-avoid-unfamiliar-neighbourhoods-and-how-one-visit-can-help"
   abstract: >
     Do people dislike options they have never encountered? We study how exposure to new neighborhoods affects work location choices of casual workers in Nairobi, Kenya, where the median participant has never visited half the neighborhoods near home. We hire workers for day-long jobs and elicit location preferences. Initially, workers sacrifice 23% of a day’s median wage, or travel 3.8 kilometers more, to avoid unfamiliar neighborhoods. Yet a single one-hour training visit to an unfamiliar neighborhood eliminates this aversion. Pessimistic beliefs about unfamiliar neighborhoods also converge after one visit, consistent with fear of the unknown. Merely announcing a visit raises valuations of an unfamiliar neighborhood by almost two-thirds as much as visiting. In our model this implies two-thirds of the visit effect reflects a first-visit cost, and one-third pessimistic beliefs. Workers also appear less likely to even consider unfamiliar neighborhoods. Unfamiliarity can deter workers from taking advantage of urban opportunities.
-
-- title: "A Review of Optimal Urban Transportation Policy"
-  pdf: "/pdf/optimal-urban-transportation-policy-review.pdf"
-  coauthors: "Milena Almagro"
-  status: "December 2026 (accepted, *Regional Science and Urban Economics*, special issue on urban economics and transport)"
-  abstract: >
-    Urban transportation markets feature both externalities and economies of scale, so decentralized outcomes are usually inefficient. We review the economics of optimal infrastructure provision and pricing within metropolitan areas. We organize the topic around a stylized model in which a planner chooses infrastructure and pricing subject to equilibrium, feasibility, and budget constraints. We then survey the evidence on travel demand and the value of travel time, on the road technology linking traffic and infrastructure to travel times, on other externalities, and on infrastructure costs. Among papers that solve for optimal policy, few study infrastructure investment and most focus on optimal pricing. We document mostly small welfare gains, with a median deadweight loss from unpriced congestion of 4 percent of the time cost of travel. In a simple benchmark model, this loss depends more on the elasticity of travel time with respect to traffic than on the demand elasticity. There is more consensus on key travel demand parameters, whereas estimates of the road technology vary by up to an order of magnitude. We conclude that better measurement of the road technology and of infrastructure costs is of first-order importance for quantifying the welfare gains from optimal policy.

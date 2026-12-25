@@ -9,13 +9,22 @@ works:
   abstract: >
     How does ethnic identification vary with education among disadvantaged minorities? We study this question for Roma people, Europe’s largest ethnic minority, using linked Romanian census data and birth records. We measure how individuals change reported ethnicity over time. Roma identification strongly declines with education, from 80% for those with no education to 40% for post-secondary graduates. We estimate a model with persistent individual heterogeneity and find 3-6 times more Roma post-secondary graduates than in official data. Survey data we collect shows that most Romanians are unaware of these patterns. Such selective changes in ethnic identification may reinforce stereotypes about marginalized groups.
 
+- title: "A Review of Optimal Urban Transportation Policy"
+  pdf: "/pdf/optimal-urban-transportation-policy-review.pdf"
+  coauthors: "Milena Almagro"
+  journal: "Regional Science and Urban Economics, Vol. 124 (March, 2027), 104315"
+  doi: "https://doi.org/10.1016/j.regsciurbeco.2026.104315"
+  status: "Special issue on urban economics and transport"
+  abstract: >
+    Urban transportation markets feature both externalities and economies of scale, so decentralized outcomes are usually inefficient. We review the economics of optimal infrastructure provision and pricing within metropolitan areas. We organize the topic around a stylized model in which a planner chooses infrastructure and pricing subject to equilibrium, feasibility, and budget constraints. We then survey the evidence on travel demand and the value of travel time, on the road technology linking traffic and infrastructure to travel times, on other externalities, and on infrastructure costs. Among papers that solve for optimal policy, few study infrastructure investment and most focus on optimal pricing. We document mostly small welfare gains, with a median deadweight loss from unpriced congestion of 4 percent of the time cost of travel. In a simple benchmark model, this loss depends more on the elasticity of travel time with respect to traffic than on the demand elasticity. There is more consensus on key travel demand parameters, whereas estimates of the road technology vary by up to an order of magnitude. We conclude that better measurement of the road technology and of infrastructure costs is of first-order importance for quantifying the welfare gains from optimal policy.
+
 - title: "Optimal Public Transportation Networks: Evidence from the World's Largest Bus Rapid Transit System in Jakarta"
   pdf: "https://www.aeaweb.org/articles?id=10.1257/aer.20230768"
   coauthors: "Arya Gaduh, Tilman Graff, Rema Hanna, and Ben Olken"
   status: "September 2026 (*American Economic Review*)"
   links:
     - text: "ungated"
-      url: "https://drive.google.com/file/d/1qeN3o4ceepdViNdbQr8guMZOmJyBjnB9/view?usp=sharing"
+      url: "/pdf/optimal-transit-networks-jakarta.pdf"
     - text: "NBER Working Paper"
       url: "https://www.nber.org/papers/w31369"
     - text: "NBER Digest"
